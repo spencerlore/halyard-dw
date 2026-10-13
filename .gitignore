@@ -1,0 +1,22 @@
+# Database files are build outputs: rebuild with scripts/build.ps1
+*.duckdb
+*.duckdb.wal
+*.wal
+*.db
+
+# Secrets and local config: never commit
+.env
+*.env
+motherduck_token*
+*.pem
+*.key
+
+# Archives and OS clutter
+*.zip
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
